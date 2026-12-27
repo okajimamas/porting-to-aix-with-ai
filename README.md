@@ -31,9 +31,9 @@ saves you some time.
 | btop | [aristocratos/btop](https://github.com/aristocratos/btop), ported to AIX by [Martin Lonkwitz](https://github.com/mawelo/aix-btop) | [patches-for-btop-on-aix](https://github.com/okajimamas/patches-for-btop-on-aix) | This project only adds a core map for many threads per core. Runs on POWER10 and POWER11. No temperature, battery or GPU values. |
 | OpenCode | [anomalyco/opencode](https://github.com/anomalyco/opencode) | [patches-for-opencode-on-aix](https://github.com/okajimamas/patches-for-opencode-on-aix) | The terminal UI, file edits and shell commands work with a local model. |
 | llama.cpp | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | [patches-for-llama-cpp-on-aix](https://github.com/okajimamas/patches-for-llama-cpp-on-aix) | Chat with Qwen4 35B-A3B and `llama-server` work on POWER11, with MMA acceleration. No web UI. |
-| stable-diffusion.cpp | [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) | Not published | Has generated one 512×512 image with FLUX.2 klein 4B, entirely on AIX. |
+| stable-diffusion.cpp | [leejet/stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) | [patches-for-stable-diffusion-cpp-on-aix](https://github.com/okajimamas/patches-for-stable-diffusion-cpp-on-aix) | Generates 512×512 images with FLUX.2 klein 4B, entirely on AIX. |
 | QEMU | [QEMU](https://www.qemu.org/) | [patches-for-qemu-on-aix](https://github.com/okajimamas/patches-for-qemu-on-aix) | Runs x86_64 guests such as Debian 13, Alpine Linux and Haiku by software emulation. No sound. |
-| Chocolate Doom | [chocolate-doom/chocolate-doom](https://github.com/chocolate-doom/chocolate-doom) | Not published | Runs in a window on Xfce with the [Freedoom](https://github.com/freedoom/freedoom) data. Moving, shooting, saving and loading work on a virtual display. No sound. Only the SDL2 library needed changes. |
+| Chocolate Doom | [chocolate-doom/chocolate-doom](https://github.com/chocolate-doom/chocolate-doom) | [patches-for-chocolate-doom-on-aix](https://github.com/okajimamas/patches-for-chocolate-doom-on-aix) | Runs in a window on Xfce with the [Freedoom](https://github.com/freedoom/freedoom) data. Moving, shooting, saving and loading work on a virtual display. No sound. Only the SDL2 library needed changes. |
 
 ## Credits
 
